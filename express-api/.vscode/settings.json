@@ -1,0 +1,9 @@
+{
+  "eslint.enable": false,
+  "editor.defaultFormatter": "oxc.oxc-vscode",
+  "editor.codeActionsOnSave": {
+    "source.format.oxc": "always",
+    // "source.fixAll.oxc": "always"
+  },
+  "editor.formatOnSave": true
+}
